@@ -42,7 +42,9 @@ npm run preview
 
 ### Deploy to GitHub Pages
 
-The repository includes a GitHub Actions workflow at `.github/workflows/deploy.yml`. Push to `main`, enable Pages with **Source: GitHub Actions**, and the site will build at:
+The included workflow at `.github/workflows/deploy.yml` builds the magazine on every push to `main` and force-publishes the production build to the `gh-pages` branch. In the repository, open **Settings → Pages** and set **Source** to **Deploy from a branch**, then choose `gh-pages` / `(root)`.
+
+The site is published at:
 
 `https://jawadiftikhar-dev.github.io/mehre-fashion-magazine/`
 
