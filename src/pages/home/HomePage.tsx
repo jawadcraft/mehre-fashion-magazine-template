@@ -57,7 +57,6 @@ export const HomePage = () => {
     getArticle('living-craft-multan-blue-pottery'),
     getArticle('hunza-in-october'),
     getArticle('slow-return-pakistani-dinner-party'),
-    getArticle('new-sound-lahore-independent-music'),
   ].filter(Boolean)
   const guide = getShoppingGuide('beauty')
   const designer = getDesigner('zarmeen-qureshi')
