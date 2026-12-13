@@ -1,0 +1,114 @@
+/* Touch target and reduced-motion refinements */
+@media (pointer: coarse) {
+  .utility-button,
+  .masthead__menu {
+    min-width: 44px;
+    min-height: 44px;
+    justify-content: center;
+  }
+
+  .icon-text-button,
+  .share-control {
+    min-height: 44px;
+  }
+
+  .reading-settings button {
+    width: 44px;
+    height: 44px;
+  }
+
+  .category-chip {
+    min-height: 44px;
+  }
+
+  .article-toc li a,
+  .index-group a,
+  .related-worlds a,
+  .trending-tags a {
+    display: flex;
+    align-items: center;
+    min-height: 44px;
+  }
+
+  .search-tags button,
+  .search-starter {
+    min-height: 44px;
+  }
+
+  .site-footer__nav a,
+  .site-footer__legal a,
+  .site-footer__social a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+  }
+
+  .site-footer__legal ul {
+    gap: 0 1rem;
+  }
+
+  .category-subnav a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .site-footer__cities-track,
+  .ticker__track {
+    animation: none;
+    width: 100%;
+    overflow-x: auto;
+  }
+
+  .story-card:hover .story-card__media img,
+  .magazine-cover:hover img,
+  .brand-card:hover .brand-card__image img,
+  .guide-card:hover .guide-card__image img,
+  .team-leader:hover .team-leader__portrait img,
+  .author-card:hover .author-card__portrait img {
+    transform: none;
+  }
+}
+
+/* ── Custom scrollbars ─────────────────────────────────────────────────── */
+html {
+  scrollbar-width: thin;
+  scrollbar-color: var(--ink) var(--surface-warm);
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--surface-warm);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--ink);
+  border: 3px solid var(--surface-warm);
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--accent-deep);
+}
+
+.search-overlay,
+.index-overlay,
+.culture-hub__strip-track {
+  scrollbar-color: var(--accent-light) #0e1a15;
+}
+
+.search-overlay::-webkit-scrollbar-track,
+.index-overlay::-webkit-scrollbar-track {
+  background: #0e1a15;
+}
+
+.search-overlay::-webkit-scrollbar-thumb {
+  background: var(--accent-light);
+  border-color: #0e1a15;
+}

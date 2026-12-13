@@ -1,0 +1,161 @@
+import type { MagazineIssue } from '../types'
+
+export const magazineIssues: MagazineIssue[] = [
+  {
+    slug: 'issue-07-the-craft-issue',
+    number: '07',
+    title: 'The Craft Issue',
+    subtitle: 'The hands behind the clothes — and a new language of luxury.',
+    releaseDate: '2026-12-01',
+    season: 'Winter 2026',
+    coverImage: 'assets/images/covers/mehre-cover-issue-07.webp',
+    coverAlt: 'MEHRÉ issue 07 cover portrait: a woman in ivory and gold embroidery.',
+    coverStory: 'the-new-language-of-luxury-pret',
+    coverLines: [
+      'The new luxury pret',
+      'Inside the zardozi atelier',
+      'Why the sari is back',
+      'Six cities, one wardrobe',
+    ],
+    featuredArticles: [
+      'the-new-language-of-luxury-pret',
+      'inside-the-atelier-couture-craft',
+      'the-return-of-the-sari',
+      'quiet-luxury-wedding-season',
+      'return-traditional-jewelry-modern-fashion',
+    ],
+    note:
+      'Our winter issue is devoted to the people who make Pakistani clothes: the embroiderers, cutters, dyers and pattern makers whose names rarely appear on a label. Photographed in Lahore and Karachi.',
+  },
+  {
+    slug: 'issue-06-the-autumn-edit',
+    number: '06',
+    title: 'The Autumn Edit',
+    subtitle: 'Tailoring, transition and the pleasure of a well-made layer.',
+    releaseDate: '2026-09-15',
+    season: 'Autumn 2026',
+    coverImage: 'assets/images/covers/mehre-cover-issue-06.webp',
+    coverAlt: 'MEHRÉ issue 06 cover: a woman in a burnt-sienna silk jacket at Lahore Fort.',
+    coverStory: 'quiet-rise-pakistani-western-wear',
+    coverLines: [
+      'The tailoring boom',
+      'A wardrobe that lasts',
+      'Lahore’s new galleries',
+      'The return of the dinner party',
+    ],
+    featuredArticles: [
+      'quiet-rise-pakistani-western-wear',
+      'practical-guide-timeless-wardrobe',
+      'lahores-creative-culture',
+      'slow-return-pakistani-dinner-party',
+      'evolution-pakistani-mens-fashion',
+    ],
+    note:
+      'The autumn issue looks at the quieter side of Pakistani style: tailoring, transitional layers, and the growing confidence of local western wear.',
+  },
+  {
+    slug: 'issue-05-the-summer-issue',
+    number: '05',
+    title: 'The Summer Issue',
+    subtitle: 'Lawn, light and the long afternoons that shape the season.',
+    releaseDate: '2026-06-01',
+    season: 'Summer 2026',
+    coverImage: 'assets/images/covers/mehre-cover-issue-05.webp',
+    coverAlt: 'MEHRÉ issue 05 cover: a woman in pistachio lawn in a sunlit garden.',
+    coverStory: 'lawn-revolution-summer-fashion',
+    coverLines: [
+      'Lawn, revisited',
+      'The five-piece wardrobe',
+      'Karachi after dark',
+      'Summer beauty, simplified',
+    ],
+    featuredArticles: [
+      'lawn-revolution-summer-fashion',
+      'monsoon-skincare-reset',
+      'karachis-new-wave-dessert-studios',
+      'hunza-in-october',
+      'accessory-edit-five-finishing-touches',
+    ],
+    note:
+      'Our summer issue celebrates the fabric that dresses Pakistan — and the designers, printers and mills making it feel new again.',
+  },
+  {
+    slug: 'issue-04-the-bridal-issue',
+    number: '04',
+    title: 'The Bridal Issue',
+    subtitle: 'A new generation writes its own rules for the most photographed day.',
+    releaseDate: '2026-03-01',
+    season: 'Spring 2026',
+    coverImage: 'assets/images/covers/mehre-cover-issue-04.webp',
+    coverAlt: 'MEHRÉ issue 04 cover: a bride in crimson zardozi beneath a Mughal arch.',
+    coverStory: 'pakistani-bridal-fashion-new-era',
+    coverLines: [
+      'The modern bride',
+      'Inside the couture atelier',
+      'A guide to wedding guest dressing',
+      'The jewelry to keep',
+    ],
+    featuredArticles: [
+      'pakistani-bridal-fashion-new-era',
+      'inside-the-atelier-couture-craft',
+      'guide-wedding-guest-dressing',
+      'bridal-makeup-conversation',
+      'return-traditional-jewelry-modern-fashion',
+    ],
+    note:
+      'A bridal issue without the noise: real conversations about craft, cost, family and the kind of wedding a couple actually wants.',
+  },
+  {
+    slug: 'issue-03-the-menswear-issue',
+    number: '03',
+    title: 'The Menswear Issue',
+    subtitle: 'The quiet confidence of a well-cut kurta — and the men changing the rules.',
+    releaseDate: '2025-12-01',
+    season: 'Winter 2025',
+    coverImage: 'assets/images/covers/mehre-cover-issue-03.webp',
+    coverAlt: 'MEHRÉ issue 03 cover: a man in an ivory sherwani and green shawl.',
+    coverStory: 'evolution-pakistani-mens-fashion',
+    coverLines: [
+      'The new sherwani',
+      'Pakistani tailoring',
+      'Five men on what they wear',
+      'The return of the kurta',
+    ],
+    featuredArticles: [
+      'evolution-pakistani-mens-fashion',
+      'practical-guide-timeless-wardrobe',
+      'accessory-edit-five-finishing-touches',
+      'new-generation-pakistani-creative-entrepreneurs',
+    ],
+    note:
+      'Menswear has been the quiet story of Pakistani fashion for a decade. This issue gives it the cover it deserves.',
+  },
+  {
+    slug: 'issue-02-the-beauty-issue',
+    number: '02',
+    title: 'The Beauty Issue',
+    subtitle: 'Skin, scent and self-knowledge — a more honest kind of beauty.',
+    releaseDate: '2025-09-01',
+    season: 'Autumn 2025',
+    coverImage: 'assets/images/covers/mehre-cover-issue-02.webp',
+    coverAlt: 'MEHRÉ issue 02 cover: a close beauty portrait with bronze makeup.',
+    coverStory: 'pakistani-skincare-brands-worth-knowing',
+    coverLines: [
+      'The new Pakistani skincare',
+      'A quieter bridal face',
+      'The fragrance wardrobe',
+      'Hair rituals that work',
+    ],
+    featuredArticles: [
+      'pakistani-skincare-brands-worth-knowing',
+      'minimal-makeup-trends-everyday-beauty',
+      'new-pakistani-perfume-wardrobe',
+      'oil-steam-patience-pakistani-hair',
+    ],
+    note:
+      'Our beauty issue begins with a question: what would honest beauty coverage look like in Pakistan? Less noise, more evidence, and room for real skin.',
+  },
+]
+
+export const getIssue = (slug: string) => magazineIssues.find((issue) => issue.slug === slug)
+export const currentIssue = magazineIssues[0]
