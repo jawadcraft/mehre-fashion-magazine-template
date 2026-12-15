@@ -4,20 +4,20 @@ A premium, fully responsive Pakistani fashion, beauty, culture and lifestyle mag
 
 **Tagline:** Style has a story. Make yours matter.
 
-**Live demo:** https://jawadiftikhar-dev.github.io/mehre-fashion-magazine/  
-**Repository:** https://github.com/jawadiftikhar-dev/mehre-fashion-magazine
+**Live demo:** https://mehre.jawadiftikhar.com/  
+**Repository:** https://github.com/jawadiftikhar-dev/mehre-fashion-magazine-template
 
 > Looking for a free React website template to download? This entire magazine — design system, pages, content architecture and image direction — is open source under the MIT licence. You can clone it, make it yours, or hire the designer to build a fully custom version.
 
 ## Download the template
 
-- **GitHub repository:** [jawadiftikhar-dev/mehre-fashion-magazine](https://github.com/jawadiftikhar-dev/mehre-fashion-magazine)
-- **Download ZIP:** [github.com/jawadiftikhar-dev/mehre-fashion-magazine/archive/refs/heads/main.zip](https://github.com/jawadiftikhar-dev/mehre-fashion-magazine/archive/refs/heads/main.zip)
-- **Live demo:** [jawadiftikhar-dev.github.io/mehre-fashion-magazine](https://jawadiftikhar-dev.github.io/mehre-fashion-magazine/)
+- **GitHub repository:** [jawadiftikhar-dev/mehre-fashion-magazine-template](https://github.com/jawadiftikhar-dev/mehre-fashion-magazine-template)
+- **Download ZIP:** [github.com/jawadiftikhar-dev/mehre-fashion-magazine-template/archive/refs/heads/main.zip](https://github.com/jawadiftikhar-dev/mehre-fashion-magazine-template/archive/refs/heads/main.zip)
+- **Live demo:** [mehre.jawadiftikhar.com](https://mehre.jawadiftikhar.com/)
 
 ```bash
-git clone https://github.com/jawadiftikhar-dev/mehre-fashion-magazine.git
-cd mehre-fashion-magazine
+git clone https://github.com/jawadiftikhar-dev/mehre-fashion-magazine-template.git
+cd mehre-fashion-magazine-template
 npm install
 npm run dev
 ```
@@ -46,9 +46,9 @@ The included workflow at `.github/workflows/deploy.yml` builds the magazine on e
 
 The site is published at:
 
-`https://jawadiftikhar-dev.github.io/mehre-fashion-magazine/`
+`https://mehre.jawadiftikhar.com/`
 
-The build script generates `404.html` and `.nojekyll` for SPA routing on GitHub Pages. The Vite base path is driven by the `GITHUB_PAGES=true` environment variable used by the workflow.
+The custom domain is configured with `public/CNAME` and the Hostinger DNS record `mehre` → `jawadiftikhar-dev.github.io`. The Vite build uses the site root (`/`). The build script generates `404.html`, `.nojekyll` and a static app shell for every sitemap route so deep links return a 200 response on GitHub Pages.
 
 ## Hire the designer
 

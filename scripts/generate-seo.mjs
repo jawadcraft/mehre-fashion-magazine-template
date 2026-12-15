@@ -68,7 +68,7 @@ const paths = uniq([
   ...infoSlugs.map((slug) => `/${slug}`),
 ]).sort()
 
-const domain = 'https://jawadiftikhar-dev.github.io/mehre-fashion-magazine'
+const domain = 'https://mehre.jawadiftikhar.com'
 
 const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">

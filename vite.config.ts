@@ -1,25 +1,22 @@
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 
-const repositoryBase = '/mehre-fashion-magazine/'
+// The publication is served from the custom domain root: https://mehre.jawadiftikhar.com/
+const base = '/'
 
-export default defineConfig(() => {
-  const base = process.env.GITHUB_PAGES === 'true' ? repositoryBase : '/'
-
-  return {
-    base,
-    plugins: [
-      react(),
-      {
-        name: 'mehre-base-href',
-        transformIndexHtml(html) {
-          return html.replaceAll('%BASE_HREF%', base)
-        },
+export default defineConfig({
+  base,
+  plugins: [
+    react(),
+    {
+      name: 'mehre-base-href',
+      transformIndexHtml(html) {
+        return html.replaceAll('%BASE_HREF%', base)
       },
-    ],
-    build: {
-      target: 'es2020',
-      cssCodeSplit: true,
     },
-  }
+  ],
+  build: {
+    target: 'es2020',
+    cssCodeSplit: true,
+  },
 })

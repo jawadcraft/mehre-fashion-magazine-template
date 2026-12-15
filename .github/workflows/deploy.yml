@@ -29,8 +29,6 @@ jobs:
         run: npm ci
 
       - name: Build the magazine
-        env:
-          GITHUB_PAGES: 'true'
         run: npm run build
 
       - name: Publish the built site to the gh-pages branch

@@ -158,7 +158,7 @@ export const Footer = () => (
               Projects
             </a>
             <a
-              href="https://github.com/jawadiftikhar-dev/mehre-fashion-magazine"
+              href="https://github.com/jawadiftikhar-dev/mehre-fashion-magazine-template"
               target="_blank"
               rel="noreferrer noopener"
             >
@@ -172,7 +172,7 @@ export const Footer = () => (
           <p>
             MEHRÉ is a fictional editorial demonstration and a{' '}
             <a
-              href="https://github.com/jawadiftikhar-dev/mehre-fashion-magazine"
+              href="https://github.com/jawadiftikhar-dev/mehre-fashion-magazine-template"
               target="_blank"
               rel="noreferrer noopener"
             >

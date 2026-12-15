@@ -13,7 +13,7 @@ interface PageMeta {
 
 const SITE_NAME = 'MEHRÉ'
 const DEFAULT_OG = 'assets/images/promotional/mehre-social-card.jpg'
-export const SITE_ORIGIN = 'https://jawadiftikhar-dev.github.io/mehre-fashion-magazine'
+export const SITE_ORIGIN = 'https://mehre.jawadiftikhar.com'
 
 export const absoluteUrl = (path: string) => {
   const base = import.meta.env.BASE_URL || '/'

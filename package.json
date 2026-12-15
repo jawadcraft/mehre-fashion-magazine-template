@@ -1,5 +1,5 @@
 {
-  "name": "mehre-fashion-magazine",
+  "name": "mehre-fashion-magazine-template",
   "private": true,
   "version": "1.0.0",
   "type": "module",
@@ -12,9 +12,9 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/jawadiftikhar-dev/mehre-fashion-magazine.git"
+    "url": "git+https://github.com/jawadiftikhar-dev/mehre-fashion-magazine-template.git"
   },
-  "homepage": "https://jawadiftikhar-dev.github.io/mehre-fashion-magazine/",
+  "homepage": "https://mehre.jawadiftikhar.com/",
   "dependencies": {
     "@fontsource-variable/manrope": "^5.3.2",
     "@fontsource/cormorant-garamond": "^5.3.1",
