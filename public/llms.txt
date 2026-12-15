@@ -6,7 +6,7 @@
 
 MEHRÉ is a digital editorial publication covering Pakistani fashion, bridal couture, beauty, wellness, culture, lifestyle, design, travel and food. The site is a free, open-source front-end template built with React and TypeScript; no emails are sent and no products are sold.
 
-Repository: https://github.com/jawadiftikhar-dev/mehre-fashion-magazine-template
+Repository: https://github.com/jawadcraft/mehre-fashion-magazine-template
 Live demo: https://mehre.jawadiftikhar.com/
 
 ## Key pages

@@ -5,18 +5,18 @@ A premium, fully responsive Pakistani fashion, beauty, culture and lifestyle mag
 **Tagline:** Style has a story. Make yours matter.
 
 **Live demo:** https://mehre.jawadiftikhar.com/  
-**Repository:** https://github.com/jawadiftikhar-dev/mehre-fashion-magazine-template
+**Repository:** https://github.com/jawadcraft/mehre-fashion-magazine-template
 
 > Looking for a free React website template to download? This entire magazine — design system, pages, content architecture and image direction — is open source under the MIT licence. You can clone it, make it yours, or hire the designer to build a fully custom version.
 
 ## Download the template
 
-- **GitHub repository:** [jawadiftikhar-dev/mehre-fashion-magazine-template](https://github.com/jawadiftikhar-dev/mehre-fashion-magazine-template)
-- **Download ZIP:** [github.com/jawadiftikhar-dev/mehre-fashion-magazine-template/archive/refs/heads/main.zip](https://github.com/jawadiftikhar-dev/mehre-fashion-magazine-template/archive/refs/heads/main.zip)
+- **GitHub repository:** [jawadcraft/mehre-fashion-magazine-template](https://github.com/jawadcraft/mehre-fashion-magazine-template)
+- **Download ZIP:** [github.com/jawadcraft/mehre-fashion-magazine-template/archive/refs/heads/main.zip](https://github.com/jawadcraft/mehre-fashion-magazine-template/archive/refs/heads/main.zip)
 - **Live demo:** [mehre.jawadiftikhar.com](https://mehre.jawadiftikhar.com/)
 
 ```bash
-git clone https://github.com/jawadiftikhar-dev/mehre-fashion-magazine-template.git
+git clone https://github.com/jawadcraft/mehre-fashion-magazine-template.git
 cd mehre-fashion-magazine-template
 npm install
 npm run dev
@@ -48,7 +48,7 @@ The site is published at:
 
 `https://mehre.jawadiftikhar.com/`
 
-The custom domain is configured with `public/CNAME` and the Hostinger DNS record `mehre` → `jawadiftikhar-dev.github.io`. The Vite build uses the site root (`/`). The build script generates `404.html`, `.nojekyll` and a static app shell for every sitemap route so deep links return a 200 response on GitHub Pages.
+The custom domain is configured with `public/CNAME` and the Hostinger DNS record `mehre` → `jawadcraft.github.io`. The Vite build uses the site root (`/`). The build script generates `404.html`, `.nojekyll` and a static app shell for every sitemap route so deep links return a 200 response on GitHub Pages.
 
 ## Hire the designer
 
