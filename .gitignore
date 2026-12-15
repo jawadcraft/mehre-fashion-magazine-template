@@ -10,3 +10,10 @@ dist-ssr
 .env.*
 !.env.example
 *.log
+
+# --- standard ignores ---
+out/
+.next/
+.playwright-mcp/
+.git__nested_bak/
+*.tsbuildinfo

@@ -1,5 +1,8 @@
 # MEHRÉ — Free Pakistani Fashion & Lifestyle Magazine Template
 
+[![Download the complete source](https://img.shields.io/badge/Download-Complete_Source_Code-111111?style=flat-square&logo=github)](https://github.com/jawadcraft/mehre-fashion-magazine-template/archive/refs/heads/main.zip)
+Prefer to browse the code? [Open the repository](https://github.com/jawadcraft/mehre-fashion-magazine-template).
+
 A premium, fully responsive Pakistani fashion, beauty, culture and lifestyle magazine — a free, open-source React + TypeScript website template that you can download, customise and deploy.
 
 **Tagline:** Style has a story. Make yours matter.
@@ -12,7 +15,7 @@ A premium, fully responsive Pakistani fashion, beauty, culture and lifestyle mag
 ## Download the template
 
 - **GitHub repository:** [jawadcraft/mehre-fashion-magazine-template](https://github.com/jawadcraft/mehre-fashion-magazine-template)
-- **Download ZIP:** [github.com/jawadcraft/mehre-fashion-magazine-template/archive/refs/heads/main.zip](https://github.com/jawadcraft/mehre-fashion-magazine-template/archive/refs/heads/main.zip)
+- **Download ZIP:** [github.com/jawadcraft/mehre-fashion-magazine-template/archive/refs/heads/main.zip](https://github.com/jawadcraft/mehre-fashion-magazine-template)
 - **Live demo:** [mehre.jawadiftikhar.com](https://mehre.jawadiftikhar.com/)
 
 ```bash
