@@ -178,6 +178,7 @@ export const Footer = () => (
             >
               free, open-source website template
             </a>
+                <a href="https://docs.jawadiftikhar.com/docs/mehre.html">Documentation</a>
             . Contributor profiles, shopping guides and prices are illustrative; no emails are sent
             and no products are sold.
           </p>
