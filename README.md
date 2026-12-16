@@ -15,7 +15,7 @@ A premium, fully responsive Pakistani fashion, beauty, culture and lifestyle mag
 ## Download the template
 
 - **GitHub repository:** [jawadcraft/mehre-fashion-magazine-template](https://github.com/jawadcraft/mehre-fashion-magazine-template)
-- **Download ZIP:** [github.com/jawadcraft/mehre-fashion-magazine-template/archive/refs/heads/main.zip](https://github.com/jawadcraft/mehre-fashion-magazine-template)
+- **Source code:** [github.com/jawadcraft/mehre-fashion-magazine-template](https://github.com/jawadcraft/mehre-fashion-magazine-template)
 - **Live demo:** [mehre.jawadiftikhar.com](https://mehre.jawadiftikhar.com/)
 
 ```bash
