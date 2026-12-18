@@ -1,0 +1,29 @@
+# MEHRÉ
+
+> MEHRÉ is a premium Pakistani fashion, beauty, culture and lifestyle magazine. Style has a story. Make yours matter.
+
+## About
+
+MEHRÉ is a digital editorial publication covering Pakistani fashion, bridal couture, beauty, wellness, culture, lifestyle, design, travel and food. The site is a free, open-source front-end template built with React and TypeScript; no emails are sent and no products are sold.
+
+Repository: https://github.com/jawadcraft/mehre-fashion-magazine-template
+Live demo: https://mehre.jawadiftikhar.com/
+
+## Key pages
+
+- [All stories](https://mehre.jawadiftikhar.com/stories)
+- [Fashion](https://mehre.jawadiftikhar.com/fashion)
+- [Beauty](https://mehre.jawadiftikhar.com/beauty)
+- [Culture](https://mehre.jawadiftikhar.com/culture)
+- [Lifestyle](https://mehre.jawadiftikhar.com/lifestyle)
+- [Designers](https://mehre.jawadiftikhar.com/designers)
+- [Brands](https://mehre.jawadiftikhar.com/brands)
+- [Shopping guides](https://mehre.jawadiftikhar.com/shopping-guides)
+- [The covers](https://mehre.jawadiftikhar.com/covers)
+- [About](https://mehre.jawadiftikhar.com/about)
+- [Editorial policy](https://mehre.jawadiftikhar.com/editorial-policy)
+- [Licensing](https://mehre.jawadiftikhar.com/licensing)
+
+## Editorial note
+
+Contributor profiles, designer studios, some products and prices are fictional editorial examples and are clearly labelled. Real brands are covered independently, with no sponsorship or endorsement implied. All original visual assets are claimed by Jawad Iftikhar; see the licensing page for the full ownership statement.
