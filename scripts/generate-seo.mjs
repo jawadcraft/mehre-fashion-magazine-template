@@ -38,10 +38,7 @@ const staticPaths = [
   '/designers',
   '/brands',
   '/shopping-guides',
-  '/search',
   '/newsletter',
-  '/newsletter/success',
-  '/newsletter/preferences',
   '/about',
   '/editorial-team',
   '/contact',
@@ -50,7 +47,6 @@ const staticPaths = [
   '/partnerships',
   '/press',
   '/careers',
-  '/saved',
   '/entertainment',
   '/celebrity',
 ]
